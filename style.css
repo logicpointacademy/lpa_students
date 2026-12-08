@@ -1,0 +1,571 @@
+ :root {
+            --navy-dark: #0b192c;
+            --navy-card: #13253f;
+            --gold-accent: #facc15;
+            --gold-hover: #eab308;
+            --teal-badge-bg: rgba(16, 185, 129, 0.18);
+            --teal-text: #34d399;
+            --teal-solid: #10b981;
+            --bg-light: #f8fafc;
+            --text-dark: #0f172a;
+            --text-muted: #64748b;
+            --border-light: #e2e8f0;
+        }
+
+        /* বেসিক রিসেট */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* ================= টপ হেডার (Deep Navy & Gold) ================= */
+        .top-header {
+            background-color: var(--navy-dark);
+            color: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(11, 25, 44, 0.25);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+        }
+
+        /* লোগো ব্যাজ */
+        .academy-logo {
+            width: 80px;
+            height: 80px;
+            display: flex;
+            margin-right: 50px;
+            
+            /*background: rgba(250, 204, 21, 0.1);
+            border: 2px solid var(--gold-accent)
+            border-radius: 14px;
+           
+            align-items: center;
+            justify-content: center;
+            color: var(--gold-accent);
+            flex-shrink: 0;
+            box-shadow: 0 0 15px rgba(250, 204, 21, 0.2);*/
+        }
+
+        .title-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .academy-title h1 {
+            font-size: 1.55rem;
+            color: #ffffff;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        .academy-title h1 span {
+            color: var(--gold-accent);
+        }
+
+        .campus-pill {
+            background-color: var(--teal-badge-bg);
+            color: var(--teal-text);
+            border: 1px solid rgba(52, 211, 153, 0.3);
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 50px;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+        }
+
+        .academy-tagline {
+            font-size: 0.88rem;
+            color: #cbd5e1;
+            margin-top: 2px;
+        }
+
+        .academy-tagline::before {
+            content: '◆ ';
+            color: var(--gold-accent);
+            font-size: 0.75rem;
+        }
+
+        /* হেডার ডান পাশের নেভিগেশন ও গোল্ড বাটন */
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 18px;
+            font-size: 0.92rem;
+            font-weight: 500;
+        }
+
+        .nav-links a {
+            color: #e2e8f0;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold-accent);
+        }
+
+        .session-btn {
+            background-color: var(--gold-accent);
+            color: var(--navy-dark);
+            padding: 8px 18px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            border: none;
+            box-shadow: 0 4px 12px rgba(250, 204, 21, 0.25);
+        }
+
+        /* ================= মেইন কন্টেইনার ================= */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 20px 60px 20px;
+        }
+
+        .section-header {
+            margin-bottom: 1.8rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            border-bottom: 2px solid var(--border-light);
+            padding-bottom: 12px;
+        }
+
+        .section-header h2 {
+            font-size: 1.5rem;
+            color: var(--navy-dark);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-header h2::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 24px;
+            background-color: var(--gold-accent);
+            border-radius: 3px;
+        }
+
+        .section-subtitle {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
+
+        /* ================= ক্রিয়েটিভ শিক্ষক সেকশন ================= */
+        .teacher-section {
+            margin-bottom: 3.5rem;
+        }
+
+        .teacher-creative-card {
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(11, 25, 44, 0.08);
+            overflow: hidden;
+            display: flex;
+            flex-direction: row;
+            border: 1px solid var(--border-light);
+        }
+
+        .teacher-left {
+            background: linear-gradient(145deg, var(--navy-dark) 0%, #162e52 100%);
+            padding: 35px 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 280px;
+            position: relative;
+            color: #ffffff;
+            text-align: center;
+            flex-shrink: 0;
+            border-right: 4px solid var(--gold-accent);
+        }
+
+        .teacher-img-wrapper {
+            position: relative;
+            margin-bottom: 15px;
+        }
+
+        .teacher-img {
+            width: 135px;
+            height: 135px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center 15%;
+            border: 3px solid var(--gold-accent);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+            display: block;
+        }
+
+        .verified-badge {
+            position: absolute;
+            bottom: 4px;
+            right: 4px;
+            background: var(--gold-accent);
+            color: var(--navy-dark);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.95rem;
+            font-weight: bold;
+            border: 2px solid var(--navy-dark);
+        }
+
+        .teacher-role-tag {
+            background: var(--teal-badge-bg);
+            color: var(--teal-text);
+            border: 1px solid rgba(52, 211, 153, 0.3);
+            padding: 4px 14px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .teacher-right {
+            padding: 32px 35px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+
+        .quote-icon {
+            position: absolute;
+            top: 15px;
+            right: 25px;
+            font-size: 4.5rem;
+            color: #f1f5f9;
+            font-family: Georgia, serif;
+            line-height: 1;
+            pointer-events: none;
+        }
+
+        .teacher-name {
+            font-size: 1.7rem;
+            color: var(--navy-dark);
+            margin-bottom: 2px;
+            font-weight: 700;
+        }
+
+        .teacher-designation {
+            color: #0d9488;
+            font-weight: 600;
+            font-size: 0.98rem;
+            margin-bottom: 14px;
+        }
+
+        .teacher-bio {
+            font-style: italic;
+            color: #475569;
+            background: #f8fafc;
+            padding: 10px 16px;
+            border-left: 3px solid var(--gold-accent);
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 18px;
+            font-size: 0.92rem;
+        }
+
+        .teacher-meta-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            font-size: 0.92rem;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #334155;
+        }
+
+        .meta-icon {
+            background: var(--navy-dark);
+            color: var(--gold-accent);
+            width: 32px;
+            height: 80px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+        .meta-item a {
+            text-decoration: none;
+        }
+
+        /* ================= শিক্ষার্থীদের কার্ড ডিজাইন ================= */
+        .student-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+        }
+
+        .student-card {
+            background-color: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .student-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 28px rgba(11, 25, 44, 0.14);
+        }
+
+        .card-image-box {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4 / 4;
+            background-color: #e2e8f0;
+            overflow: hidden;
+        }
+
+        .student-img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            object-position: center 8%;
+            transition: transform 0.4s ease;
+        }
+
+        .student-card:hover .student-img {
+            transform: scale(1.04);
+        }
+
+        .id-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: #ffffff;
+            color: var(--navy-dark);
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 4px 11px;
+            border-radius: 50px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+            z-index: 2;
+        }
+
+        .batch-badge {
+            position: absolute;
+            bottom: 12px;
+            left: 12px;
+            background: rgba(11, 25, 44, 0.88);
+            backdrop-filter: blur(4px);
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 4px 11px;
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+            z-index: 2;
+        }
+
+        .batch-gold {
+            color: var(--gold-accent);
+            border: 1px solid rgba(250, 204, 21, 0.35);
+        }
+
+        .batch-teal {
+            color: var(--teal-text);
+            border: 1px solid rgba(52, 211, 153, 0.35);
+        }
+
+        .card-body {
+            padding: 18px 20px 22px 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .student-name {
+            font-size: 1.2rem;
+            color: var(--navy-dark);
+            font-weight: 700;
+            margin-bottom: 3px;
+        }
+
+        .student-subject {
+            font-size: 0.88rem;
+            color: #0d9488;
+            font-weight: 600;
+            margin-bottom: 14px;
+        }
+
+        .student-meta {
+            border-top: 1px solid #f1f5f9;
+            padding-top: 12px;
+            font-size: 0.88rem;
+            color: #475569;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .student-meta span strong {
+            color: var(--navy-dark);
+        }
+
+
+        .lp-footer {
+            background-color: #F2EDE3;
+            color: #1f2937;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            padding: 32px 20px;
+            border: 1px solid #e2dbd0;
+            border-radius: 10px;
+        }
+
+        .lp-footer-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .lp-footer-brand {
+            font-weight: 700;
+            font-size: 1.05rem;
+            letter-spacing: -0.01em;
+            color: #111827;
+        }
+
+        .lp-footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .lp-footer-links a {
+            text-decoration: none;
+            color: #4b5563;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+
+        .lp-footer-links a:hover {
+            color: #111827;
+        }
+
+        .lp-footer-copy {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin: 0;
+        }
+
+        /* ================= মোবাইল রেস্পন্সিভ ================= */
+        @media (max-width: 768px) {
+            /* মোবাইলে হেডারের লেখা ও মেনু লুকিয়ে শুধুমাত্র লোগো রাখা হলো */
+            .academy-tagline, .campus-pill,
+            .header-actions {
+                display: none;
+            }
+
+            .header-container {
+                justify-content: center;
+                padding: 12px 15px;
+            }
+
+            .brand {
+                gap: 0;
+            }
+
+            .teacher-creative-card {
+                flex-direction: column;
+            }
+
+            .teacher-left {
+                width: 100%;
+                border-right: none;
+                border-bottom: 4px solid var(--gold-accent);
+                padding: 25px 20px;
+            }
+
+            .teacher-img {
+                width: 115px;
+                height: 115px;
+            }
+
+            .teacher-right {
+                padding: 22px 18px;
+                text-align: center;
+            }
+
+            .teacher-name {
+                font-size: 1.45rem;
+            }
+
+            .teacher-bio {
+                text-align: left;
+            }
+
+            .teacher-meta-grid {
+                grid-template-columns: 1fr;
+                text-align: left;
+            }
+
+            .card-image-box {
+                aspect-ratio: 1 / 1;
+            }
+
+            .lp-footer-inner {
+            flex-direction: column;
+             text-align: center;
+            }
+        }

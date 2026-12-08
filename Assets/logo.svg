@@ -1,0 +1,67 @@
+<svg viewBox="11.040000000000001 77.92 384.8 244.79999999999998" xmlns="http://www.w3.org/2000/svg" style="max-height: 500px" width="384.8" height="244.79999999999998">
+  <defs>
+    
+    <linearGradient y2="100%" x2="100%" y1="0%" x1="0%" id="emeraldGate">
+      <stop stop-color="#6ee7b7" offset="0%"/>
+      <stop stop-color="#34d399" offset="50%"/>
+      <stop stop-color="#059669" offset="100%"/>
+    </linearGradient>
+
+    
+    <linearGradient y2="100%" x2="100%" y1="0%" x1="0%" id="goldGate">
+      <stop stop-color="#fef08a" offset="0%"/>
+      <stop stop-color="#facc15" offset="50%"/>
+      <stop stop-color="#d97706" offset="100%"/>
+    </linearGradient>
+
+    
+    <linearGradient y2="100%" x2="0%" y1="0%" x1="0%" id="whiteGate">
+      <stop stop-color="#ffffff" offset="0%"/>
+      <stop stop-color="#e2e8f0" offset="100%"/>
+    </linearGradient>
+
+    
+    <filter height="130%" width="130%" y="-15%" x="-15%" id="gateShadow">
+      <feDropShadow flood-opacity="0.55" flood-color="#091322" stdDeviation="6" dy="6" dx="0"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#gateShadow)">
+    
+    <g stroke-linejoin="round" stroke-linecap="round" stroke-width="13" stroke="url(#emeraldGate)" fill="none">
+      <line y2="146" x2="94" y1="146" x1="28"/>
+      <line y2="254" x2="94" y1="254" x1="28"/>
+    </g>
+
+    
+    <circle fill="url(#goldGate)" r="11" cy="146" cx="28"/>
+    <circle fill="url(#goldGate)" r="11" cy="254" cx="28"/>
+
+    
+    <path stroke-linecap="round" stroke-width="15" stroke="url(#emeraldGate)" fill="none" d="M 78,94 Q 124,200 78,306"/>
+
+    
+    <path stroke-linejoin="round" stroke-width="15" stroke="url(#whiteGate)" fill="#13253f" d="M 106,90 Q 152,200 106,310 L 194,310 C 266,310 314,264 326,200 C 314,136 266,90 194,90 Z"/>
+
+    
+    <g stroke-linejoin="round" stroke-linecap="round" fill="none" id="lpa-inside">
+      
+      <path stroke-width="13" stroke="url(#whiteGate)" d="M 148,164 L 148,236 L 178,236"/>
+
+      
+      <path stroke-width="13" stroke="url(#goldGate)" d="M 198,236 L 198,164 L 218,164 C 236,164 244,174 244,186 C 244,198 236,208 218,208 L 198,208"/>
+
+      
+      <path stroke-width="13" stroke="url(#emeraldGate)" d="M 256,236 L 276,164 L 296,236"/>
+      <line stroke-width="10" stroke="url(#goldGate)" y2="214" x2="288" y1="214" x1="264"/>
+    </g>
+
+    
+    
+    <circle stroke-width="10" stroke="url(#goldGate)" fill="#13253f" r="15" cy="200" cx="342"/>
+
+    
+    <line stroke-linecap="round" stroke-width="13" stroke="url(#emeraldGate)" y2="200" x2="378" y1="200" x1="358"/>
+    <circle fill="url(#goldGate)" r="10" cy="200" cx="380"/>
+  </g>
+</svg>
