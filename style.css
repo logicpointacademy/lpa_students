@@ -522,6 +522,11 @@
                 padding: 12px 15px;
             }
 
+            .academy-title h1 {
+            margin-left: 10px;
+            text-align: center;
+        }
+
             .brand {
                 gap: 0;
             }
